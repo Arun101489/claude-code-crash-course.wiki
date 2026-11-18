@@ -1,4 +1,3 @@
-# Claude Code + OpenRouter (DeepSeek V4 Flash) Setup Guide
 
 ## Step 1: Install Claude Code
 
